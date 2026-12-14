@@ -11,6 +11,8 @@ A static, responsive website with separate pages for Home, Services, About, Port
 - `pricing.html` — Starting prices
 - `contact.html` — Contact details and WhatsApp inquiry form
 - `Califax-Tech-Logo-Primary.png` — Company logo used in the header and footer on every page
+- `Califax-Tech Neon Dashboard Interface-1.png` — Growth dashboard image used in the home page hero
+- `Green School Website Concept-4.png`, `Neon Green Restaurant Website Mockup-5.png` and `Neon Green Electronics Store UI Mockup-6.png` — Sample concept images used in the portfolio
 
 ## Edit the contact details
 
